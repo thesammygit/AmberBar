@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="title description">
+  <title id="title">AmberBar</title>
+  <desc id="description">Night Mode for MagSafe. A crescent moon and a power trace beside a MacBook with a glowing amber connector.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1200" height="368" rx="30"/></clipPath>
+    <linearGradient id="sky" x2="1" y2="0.75">
+      <stop stop-color="#211f31"/><stop offset=".52" stop-color="#11121c"/><stop offset="1" stop-color="#080a10"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#cd7229" stop-opacity=".36"/><stop offset=".56" stop-color="#a85432" stop-opacity=".13"/><stop offset="1" stop-color="#bd6b4e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="moon" x1="0" y1="1" x2=".75" y2="0">
+      <stop stop-color="#ff8733"/><stop offset="1" stop-color="#ffde91"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" x2=".58" y2=".08">
+      <stop stop-color="#898b96"/><stop offset=".012" stop-color="#d1cbd1"/><stop offset=".025" stop-color="#7d808e"/>
+      <stop offset=".055" stop-color="#555765"/><stop offset=".5" stop-color="#3a3e4f"/><stop offset="1" stop-color="#282d3c"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#535461"/><stop offset=".43" stop-color="#b1a99f"/><stop offset=".72" stop-color="#514f56"/><stop offset="1" stop-color="#333540"/>
+    </linearGradient>
+    <linearGradient id="plug" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#9396a4"/><stop offset=".014" stop-color="#eee2d1"/><stop offset=".055" stop-color="#b2aea8"/>
+      <stop offset=".28" stop-color="#99969a"/><stop offset=".66" stop-color="#6a6974"/><stop offset=".945" stop-color="#44444e"/>
+      <stop offset=".978" stop-color="#61606a"/><stop offset="1" stop-color="#292a34"/>
+    </linearGradient>
+    <linearGradient id="collar" x2="0" y2="1">
+      <stop stop-color="#454651"/><stop offset=".2" stop-color="#a1a1a8"/><stop offset=".6" stop-color="#6f7180"/><stop offset=".94" stop-color="#303340"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffbc43" stop-opacity=".98"/><stop offset=".13" stop-color="#ff9123" stop-opacity=".82"/>
+      <stop offset=".45" stop-color="#ff7b1a" stop-opacity=".28"/><stop offset="1" stop-color="#ff7514" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="braid" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(15)">
+      <path d="M-5 5L5-5M0 10L10 0M5 15L15 5" stroke="#cecfde" stroke-width="3" opacity=".35"/>
+      <path d="M-5 5L5 15M0 0L10 10M5-5L15 5" stroke="#13151d" stroke-width="3" opacity=".37"/>
+    </pattern>
+    <path id="cord" d="M-208 0C-352 0-296 192-536 192"/>
+    <path id="star" d="M0-10Q1-1 9 0Q1 1 0 10Q-1 1-9 0Q-1-1 0-10"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0H1200V368H0Z"/>
+    <ellipse fill="url(#haze)" cx="941" cy="126" rx="486" ry="395"/>
+    <g fill="#e1d9ee" opacity=".61">
+      <circle cx="51" cy="78" r="1.4"/><circle cx="219" cy="52" r="1.5"/><circle cx="468" cy="85" r="1.2"/>
+      <circle cx="620" cy="126" r="1.8"/><circle cx="589" cy="245" r="1.4"/><circle cx="745" cy="93" r="1.5"/>
+      <circle cx="818" cy="294" r="1.4"/><circle cx="364" cy="305" r="1.3"/><circle cx="138" cy="293" r="1.2"/>
+      <circle cx="558" cy="56" r="1.2"/><circle cx="684" cy="196" r="1.2"/><circle cx="864" cy="45" r="1.3"/>
+    </g>
+    <g fill="#ffe2ad">
+      <use href="#star" transform="translate(679 71) scale(.73)"/>
+      <use href="#star" transform="translate(556 297) scale(.54)"/>
+      <use href="#star" transform="translate(71 232) scale(.48)"/>
+    </g>
+    <g transform="translate(994 136) rotate(-17)">
+      <path fill="#06070c" d="M-15-320H490V500H-15Z"/>
+      <rect x="0" y="-320" width="490" height="820" fill="url(#body)"/>
+      <path d="M-11-320V500" stroke="url(#edge)" stroke-width="8"/>
+      <path d="M3-320V500" stroke="#f4ddd3" opacity=".5" stroke-width="2"/>
+      <path d="M-14-78V78" stroke="#0d0e15" stroke-width="12" stroke-linecap="round"/>
+      <rect x="-14" y="128" width="9" height="63" rx="4" fill="#17181f"/>
+      <rect x="-14" y="219" width="9" height="63" rx="4" fill="#17181f"/>
+      <g fill="none">
+        <use href="#cord" stroke="#080911" stroke-width="38" transform="translate(0 8)" opacity=".6"/>
+        <use href="#cord" stroke="#454655" stroke-width="32"/>
+        <use href="#cord" stroke="#797886" stroke-width="24" transform="translate(0 -3)"/>
+        <use href="#cord" stroke="url(#braid)" stroke-width="31"/>
+      </g>
+      <rect x="-237" y="-21" width="81" height="42" rx="6" fill="url(#collar)"/>
+      <rect x="-191" y="-21" width="25" height="42" fill="#12121a" opacity=".35"/>
+      <rect x="-183" y="-69" width="166" height="151" rx="22" fill="#080a10" opacity=".66"/>
+      <rect x="-177" y="-74" width="163" height="148" rx="19" fill="url(#plug)" stroke="#34333b" stroke-width="1.5"/>
+      <path d="M-172-58V56" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+      <path d="M-21-64V63" stroke="#24252a" stroke-opacity=".5" stroke-width="1.6"/>
+      <ellipse cx="-93" cy="0" rx="142" ry="130" fill="url(#glow)" opacity=".55"/>
+      <circle cx="-93" r="54" fill="url(#glow)"/>
+      <circle cx="-93" r="13" fill="#ff7a00"/>
+      <circle cx="-93" r="10.5" fill="#ffce47"/>
+      <circle cx="-93" r="8.2" fill="#fff5b8"/>
+    </g>
+    <g transform="translate(85 105)">
+      <path fill="url(#moon)" d="M69 1A57 57 0 1 0 113 73A48 48 0 0 1 69 1Z"/>
+      <path d="M76 43H84L90 29L99 56L105 43H114" fill="none" stroke="#ffd889" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5"/>
+    </g>
+    <g font-family="-apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif">
+      <text x="224" y="195" font-size="94" font-weight="700" letter-spacing="-2.0" fill="#fff9f2">AmberBar</text>
+      <text x="94" y="265" font-size="37" font-weight="400" letter-spacing="-.35" fill="#d6cdd7">Night Mode for MagSafe</text>
+    </g>
+  </g>
+</svg>
