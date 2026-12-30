@@ -3,7 +3,6 @@ import ServiceManagement
 
 struct SettingsPanel:View {
     @ObservedObject var model:Monitor
-    @State private var removalError=false
     var body:some View {
         VStack(alignment:.leading,spacing:13) {
             Text("Menu bar").font(.headline)
@@ -29,10 +28,10 @@ struct SettingsPanel:View {
             Divider()
             Text("Sensor history stays in memory for 15 minutes. A dash means a reading is unavailable. Temperatures average the available sensors.").font(.callout).foregroundStyle(.secondary).fixedSize(horizontal:false,vertical:true)
             Button("Uninstall AmberBar…",role:.destructive) {
-                let removal=URL(fileURLWithPath:"/Library/PrivilegedHelperTools/local.amberbar/Uninstall AmberBar.command")
-                if !NSWorkspace.shared.open(removal) { removalError=true }
+                model.dismissPanel()
+                DispatchQueue.main.async { Uninstaller.confirm() }
             }.buttonStyle(.plain).foregroundStyle(.red)
-            Text(removalError ? "Uninstaller unavailable." : "Requires administrator approval.").font(.caption).foregroundStyle(.secondary)
+            Text("Requires administrator approval.").font(.caption).foregroundStyle(.secondary)
         }.padding(18)
     }
 }
