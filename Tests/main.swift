@@ -1,0 +1,7 @@
+policyTests()
+serviceTests()
+sensorTests()
+interactionTests()
+firmwareTiming()
+portableTests()
+finish()
