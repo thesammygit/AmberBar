@@ -18,7 +18,7 @@ fi
 bundle=$(
     printf 'owner=%s\nbuild=%q\nsource=%q\n' "$UID" "$d" "$PWD/Install"
     printf 'clientHash=%s\nserviceHash=%s\n' "$clientHash" "$serviceHash"
-    printf 'uninstallHash=%s\nremoveHash=%s\nplistHash=%s\n' "$(hash Install/Uninstall.command)" "$(hash Install/remove.sh)" "$(hash Install/local.magsafe.amber.plist)"
+    printf 'removeHash=%s\nplistHash=%s\n' "$(hash Install/remove.sh)" "$(hash Install/local.magsafe.amber.plist)"
     cat Install/transaction.sh Install/Upgrade.sh
 )
 bash -n <<<"$bundle"

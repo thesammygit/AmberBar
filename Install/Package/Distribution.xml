@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<installer-gui-script minSpecVersion="2">
+  <title>AmberBar</title>
+  <options customize="never" require-scripts="false" hostArchitectures="arm64" rootVolumeOnly="true"/>
+  <domains enable_anywhere="false" enable_currentUserHome="false" enable_localSystem="true"/>
+  <volume-check><allowed-os-versions><os-version min="14.0"/></allowed-os-versions></volume-check>
+  <welcome file="Welcome.html" mime-type="text/html"/>
+  <conclusion file="Finish.html" mime-type="text/html"/>
+  <choices-outline><line choice="amberbar"/></choices-outline>
+  <choice id="amberbar" visible="false" title="AmberBar and MagSafe light helper">
+    <pkg-ref id="local.amberbar.installer"/>
+  </choice>
+  <pkg-ref id="local.amberbar.installer" version="APP_VERSION" onConclusion="none">AmberBarCore.pkg</pkg-ref>
+</installer-gui-script>

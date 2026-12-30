@@ -35,7 +35,7 @@ else
 fi
 digest() {
     local actual
-    actual=$(shasum -a 256 "$1" | awk '{print $1}')
+    actual=$(/usr/bin/openssl dgst -sha256 -r "$1" | awk '{print $1}')
     if [[ "$actual" != "$2" ]]; then echo "Unexpected file: $1" >&2; return 1; fi
 }
 if [[ ! -d /Library/PrivilegedHelperTools ]]; then
@@ -61,9 +61,7 @@ install -m 755 "$build/AmberBar.app/Contents/MacOS/AmberBar" "$stage/app/Content
 mv "$stage/app" "$stage/AmberBar.app"
 codesign --verify --strict -R="cdhash H\"$clientHash\"" "$stage/AmberBar.app"
 mv "$stage/AmberBar.app" "$stage/app"
-install -m 755 "$source/Uninstall.command" "$stage/data/Uninstall AmberBar.command"
 install -m 700 "$source/remove.sh" "$stage/data/remove.sh"
-digest "$stage/data/Uninstall AmberBar.command" "$uninstallHash"
 digest "$stage/data/remove.sh" "$removeHash"
 install -m 644 "$source/$name.plist" "$stage/job"
 digest "$stage/job" "$plistHash"
